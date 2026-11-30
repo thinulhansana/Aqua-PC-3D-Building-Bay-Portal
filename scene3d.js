@@ -936,11 +936,30 @@
 
   function rebuildGPU(animateFlyIn = false) {
     if (activeGpuMesh) {
+      const sharedMats = new Set(Object.values(pc.materials));
+      const gpuMats = new Set();
+      const gpuTextures = new Set();
+      activeGpuMesh.traverse((o) => {
+        if (!o.isMesh) return;
+        const mats = Array.isArray(o.material) ? o.material : [o.material];
+        mats.forEach((m) => {
+          if (!m || sharedMats.has(m)) return;
+          gpuMats.add(m);
+          if (m.map && m.blending !== THREE.AdditiveBlending) gpuTextures.add(m.map);
+          if (m.emissiveMap) gpuTextures.add(m.emissiveMap);
+          if (m.alphaMap) gpuTextures.add(m.alphaMap);
+        });
+      });
+      for (let i = pc.rgbZones.length - 1; i >= 0; i--) {
+        if (gpuMats.has(pc.rgbZones[i].mat)) pc.rgbZones.splice(i, 1);
+      }
       for (let i = pc.fans.length - 1; i >= 0; i--) {
         if (pc.fans[i].userData && pc.fans[i].userData.gpu) {
           pc.fans.splice(i, 1);
         }
       }
+      gpuTextures.forEach((tex) => tex.dispose && tex.dispose());
+      gpuMats.forEach((m) => m.dispose && m.dispose());
       rigRoot.remove(activeGpuMesh);
     }
     activeGpuMesh = pc.makeGPU(state.gpu, state.gpuMount);
@@ -1035,6 +1054,7 @@
     ram: { theta: -0.25, phi: 1.32, radius: 3.9, target: [-0.25, 3.85, -0.5] },
     cooling: { theta: 0.52, phi: 1.16, radius: 5.4, target: [0.0, 4.25, 0.0] },
     psu: { theta: 0.4, phi: 1.5, radius: 4.9, target: [-0.6, 0.9, 0.2] },
+    ssd: { theta: 0.18, phi: 1.36, radius: 3.8, target: [-1.45, 3.2, -0.9] },
   };
 
   const camCtrl = {
@@ -1276,7 +1296,7 @@
         };
         pc.setSSDLabel(labels[value] || "AQUA NVMe GEN4");
         flyIn.ssd = 0;
-        if (!skipCameraFocus) focusPreset("gpu");
+        if (!skipCameraFocus) focusPreset("ssd");
       } else if (category === "psu") {
         const map = {
           "850w": ["850", "GOLD"],
@@ -1350,7 +1370,7 @@
         1: "bay",
         2: "full",
         3: "cpu",
-        4: "gpu",
+        4: "ssd",
         5: "ram",
         6: "cooling",
         7: "gpu",

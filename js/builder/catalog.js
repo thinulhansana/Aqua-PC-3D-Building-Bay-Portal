@@ -24,66 +24,66 @@ export const CATEGORIES = [
 export const CPUS = [
   {
     id: "r7-9800x3d", name: "AMD Ryzen 7 9800X3D", brand: "amd", socket: "AM5",
-    cores: 8, threads: 16, boost: 5.2, tdp: 120, game: 1.1, mt: 0.64, price: 168000,
+    cores: 8, threads: 16, boost: 5.2, tdp: 120, game: 1.1, mt: 0.64, price: 156500,
     ihs: ["AMD RYZEN™ 7", "9800X3D"], tag: "Fastest Gaming CPU",
   },
   {
     id: "r9-9950x3d", name: "AMD Ryzen 9 9950X3D", brand: "amd", socket: "AM5",
-    cores: 16, threads: 32, boost: 5.7, tdp: 170, game: 1.09, mt: 1.12, price: 248000,
+    cores: 16, threads: 32, boost: 5.7, tdp: 170, game: 1.09, mt: 1.12, price: 235500,
     ihs: ["AMD RYZEN™ 9", "9950X3D"], tag: "Gaming + Creator",
   },
   {
     id: "ryzen-7950x3d", name: "AMD Ryzen 9 7950X3D", brand: "amd", socket: "AM5",
-    cores: 16, threads: 32, boost: 5.7, tdp: 120, game: 1.03, mt: 1.0, price: 192000,
+    cores: 16, threads: 32, boost: 5.7, tdp: 120, game: 1.03, mt: 1.0, price: 207500,
     ihs: ["AMD RYZEN™ 9", "7950X3D"],
   },
   {
     id: "ryzen-7800x3d", name: "AMD Ryzen 7 7800X3D", brand: "amd", socket: "AM5",
-    cores: 8, threads: 16, boost: 5.0, tdp: 120, game: 1.0, mt: 0.56, price: 128000,
+    cores: 8, threads: 16, boost: 5.0, tdp: 120, game: 1.0, mt: 0.56, price: 98500,
     ihs: ["AMD RYZEN™ 7", "7800X3D"], tag: "Best Value Gaming",
   },
   {
     id: "r5-7600x", name: "AMD Ryzen 5 7600X", brand: "amd", socket: "AM5",
-    cores: 6, threads: 12, boost: 5.3, tdp: 105, game: 0.86, mt: 0.42, price: 64000,
+    cores: 6, threads: 12, boost: 5.3, tdp: 105, game: 0.86, mt: 0.42, price: 61500,
     ihs: ["AMD RYZEN™ 5", "7600X"], tag: "Budget King",
   },
   {
     id: "ultra9-285k", name: "Intel Core Ultra 9 285K", brand: "intel", socket: "LGA1851",
-    cores: 24, threads: 24, boost: 5.7, tdp: 250, game: 0.97, mt: 1.1, price: 218000,
+    cores: 24, threads: 24, boost: 5.7, tdp: 250, game: 0.97, mt: 1.1, price: 181500,
     ihs: ["INTEL® CORE™", "ULTRA 9 285K"], tag: "Newest Intel",
   },
   {
     id: "i9-14900k", name: "Intel Core i9-14900K", brand: "intel", socket: "LGA1700",
-    cores: 24, threads: 32, boost: 6.0, tdp: 253, game: 1.0, mt: 1.0, price: 186000,
+    cores: 24, threads: 32, boost: 6.0, tdp: 253, game: 1.0, mt: 1.0, price: 184500,
     ihs: ["INTEL® CORE™", "i9-14900K"],
   },
   {
     id: "i7-14700k", name: "Intel Core i7-14700K", brand: "intel", socket: "LGA1700",
-    cores: 20, threads: 28, boost: 5.6, tdp: 253, game: 0.95, mt: 0.87, price: 136000,
+    cores: 20, threads: 28, boost: 5.6, tdp: 253, game: 0.95, mt: 0.87, price: 140000,
     ihs: ["INTEL® CORE™", "i7-14700K"],
   },
   {
     id: "i5-14600k", name: "Intel Core i5-14600K", brand: "intel", socket: "LGA1700",
-    cores: 14, threads: 20, boost: 5.3, tdp: 181, game: 0.9, mt: 0.62, price: 96000,
+    cores: 14, threads: 20, boost: 5.3, tdp: 181, game: 0.9, mt: 0.62, price: 95000,
     ihs: ["INTEL® CORE™", "i5-14600K"],
   },
 ];
 
 /* ───────────────────────── Motherboards ───────────────────────── */
 export const MOBOS = [
-  { id: "x870e-hydro", name: "Aqua Hydro X870E WiFi 7", socket: "AM5", chipset: "X870E", price: 142000, feat: "PCIe 5.0 · USB4 · 20+2 VRM" },
-  { id: "x670e-pro", name: "Aqua X670E Pro WiFi", socket: "AM5", chipset: "X670E", price: 106000, feat: "PCIe 5.0 · 18+2 VRM" },
-  { id: "b650e-gaming", name: "Aqua B650E Gaming WiFi", socket: "AM5", chipset: "B650E", price: 69000, feat: "PCIe 5.0 GPU · 14+2 VRM" },
-  { id: "z890-hydro", name: "Aqua Hydro Z890 Extreme", socket: "LGA1851", chipset: "Z890", price: 138000, feat: "Thunderbolt 5 · WiFi 7" },
-  { id: "z790-hydro", name: "Aqua Hydro Z790 WiFi 7", socket: "LGA1700", chipset: "Z790", price: 112000, feat: "PCIe 5.0 · 20+1 VRM" },
-  { id: "b760-gaming", name: "Aqua B760 Gaming WiFi", socket: "LGA1700", chipset: "B760", price: 63000, feat: "DDR5 · 12+1 VRM" },
+  { id: "x870e-hydro", name: "Aqua Hydro X870E WiFi 7", socket: "AM5", chipset: "X870E", price: 164500, feat: "PCIe 5.0 · USB4 · 20+2 VRM" },
+  { id: "x670e-pro", name: "Aqua X670E Pro WiFi", socket: "AM5", chipset: "X670E", price: 129000, feat: "PCIe 5.0 · 18+2 VRM" },
+  { id: "b650e-gaming", name: "Aqua B650E Gaming WiFi", socket: "AM5", chipset: "B650E", price: 79500, feat: "PCIe 5.0 GPU · 14+2 VRM" },
+  { id: "z890-hydro", name: "Aqua Hydro Z890 Extreme", socket: "LGA1851", chipset: "Z890", price: 171500, feat: "Thunderbolt 5 · WiFi 7" },
+  { id: "z790-hydro", name: "Aqua Hydro Z790 WiFi 7", socket: "LGA1700", chipset: "Z790", price: 118500, feat: "PCIe 5.0 · 20+1 VRM" },
+  { id: "b760-gaming", name: "Aqua B760 Gaming WiFi", socket: "LGA1700", chipset: "B760", price: 71000, feat: "DDR5 · 12+1 VRM" },
 ];
 
 /* ───────────────────────── CPU Coolers ───────────────────────── */
 export const COOLERS = [
-  { id: "aio360", name: "Aqua Hydro 360mm LCD AIO", capacity: 320, price: 58000, feat: "Triple 120mm ARGB · 2.1\" Live LCD" },
-  { id: "aio240", name: "Aqua Hydro 240mm LCD AIO", capacity: 250, price: 39000, feat: "Dual 120mm ARGB · Braided Loop" },
-  { id: "air", name: "Aqua Dual-Tower 6-Heatpipe Air", capacity: 220, price: 22000, feat: "Nickel Copper Pipes · Silent 120mm" },
+  { id: "aio360", name: "Aqua Hydro 360mm LCD AIO", capacity: 320, price: 51500, feat: "Triple 120mm ARGB · 2.1\" Live LCD" },
+  { id: "aio240", name: "Aqua Hydro 240mm LCD AIO", capacity: 250, price: 40500, feat: "Dual 120mm ARGB · Braided Loop" },
+  { id: "air", name: "Aqua Dual-Tower 6-Heatpipe Air", capacity: 220, price: 24000, feat: "Nickel Copper Pipes · Silent 120mm" },
 ];
 
 /* ───────────────────────── Graphics Cards ─────────────────────────
@@ -100,77 +100,77 @@ export const GPUS = [
     perf: { cp: 126, aaa: 202, esp: 650 }, dims: { L: 3.3, H: 1.38, T: 0.64, fans: 3, label: "RTX 5080" },
   },
   {
-    id: "rtx5070ti", name: "NVIDIA GeForce RTX 5070 Ti", brand: "nvidia", vram: "16GB GDDR7", tbp: 300, price: 335000,
+    id: "rtx5070ti", name: "NVIDIA GeForce RTX 5070 Ti", brand: "nvidia", vram: "16GB GDDR7", tbp: 300, price: 385000,
     perf: { cp: 101, aaa: 176, esp: 590 }, dims: { L: 3.1, H: 1.3, T: 0.6, fans: 3, label: "RTX 5070 Ti" }, tag: "Sweet Spot",
   },
   {
-    id: "rtx4090", name: "NVIDIA GeForce RTX 4090", brand: "nvidia", vram: "24GB GDDR6X", tbp: 450, price: 820000,
+    id: "rtx4090", name: "NVIDIA GeForce RTX 4090", brand: "nvidia", vram: "24GB GDDR6X", tbp: 450, price: 825000,
     perf: { cp: 138, aaa: 215, esp: 660 }, dims: null,
   },
   {
-    id: "rtx4080s", name: "NVIDIA RTX 4080 SUPER", brand: "nvidia", vram: "16GB GDDR6X", tbp: 320, price: 405000,
+    id: "rtx4080s", name: "NVIDIA RTX 4080 SUPER", brand: "nvidia", vram: "16GB GDDR6X", tbp: 320, price: 465000,
     perf: { cp: 108, aaa: 186, esp: 605 }, dims: null,
   },
   {
-    id: "rtx4070s", name: "NVIDIA RTX 4070 SUPER", brand: "nvidia", vram: "12GB GDDR6X", tbp: 220, price: 232000,
+    id: "rtx4070s", name: "NVIDIA RTX 4070 SUPER", brand: "nvidia", vram: "12GB GDDR6X", tbp: 220, price: 317500,
     perf: { cp: 86, aaa: 156, esp: 525 }, dims: null,
   },
   {
-    id: "rtx4060", name: "NVIDIA GeForce RTX 4060", brand: "nvidia", vram: "8GB GDDR6", tbp: 115, price: 112000,
+    id: "rtx4060", name: "NVIDIA GeForce RTX 4060", brand: "nvidia", vram: "8GB GDDR6", tbp: 115, price: 141500,
     perf: { cp: 52, aaa: 104, esp: 410 }, dims: null, tag: "1080p Starter",
   },
   {
-    id: "rx9070xt", name: "AMD Radeon RX 9070 XT", brand: "amd", vram: "16GB GDDR6", tbp: 304, price: 258000,
+    id: "rx9070xt", name: "AMD Radeon RX 9070 XT", brand: "amd", vram: "16GB GDDR6", tbp: 304, price: 311500,
     perf: { cp: 93, aaa: 171, esp: 565 }, dims: { L: 3.05, H: 1.3, T: 0.58, fans: 3, label: "RX 9070 XT" }, tag: "Best Value",
   },
   {
-    id: "rx7900xtx", name: "AMD Radeon RX 7900 XTX", brand: "amd", vram: "24GB GDDR6", tbp: 355, price: 385000,
+    id: "rx7900xtx", name: "AMD Radeon RX 7900 XTX", brand: "amd", vram: "24GB GDDR6", tbp: 355, price: 495000,
     perf: { cp: 95, aaa: 182, esp: 600 }, dims: { L: 3.25, H: 1.38, T: 0.66, fans: 3, label: "RX 7900 XTX" },
   },
   {
-    id: "rx7800xt", name: "AMD Radeon RX 7800 XT", brand: "amd", vram: "16GB GDDR6", tbp: 263, price: 186000,
+    id: "rx7800xt", name: "AMD Radeon RX 7800 XT", brand: "amd", vram: "16GB GDDR6", tbp: 263, price: 200000,
     perf: { cp: 72, aaa: 141, esp: 485 }, dims: null,
   },
   {
-    id: "arc-b580", name: "Intel Arc B580", brand: "intel", vram: "12GB GDDR6", tbp: 190, price: 92000,
+    id: "arc-b580", name: "Intel Arc B580", brand: "intel", vram: "12GB GDDR6", tbp: 190, price: 128500,
     perf: { cp: 46, aaa: 96, esp: 365 }, dims: { L: 2.55, H: 1.18, T: 0.45, fans: 2, label: "ARC B580" },
   },
 ];
 
 /* ───────────────────────── Memory ───────────────────────── */
 export const RAMS = [
-  { id: "32gb-2x16", name: "32GB (2×16GB) DDR5-6000 CL30", sticks: 2, size: 32, price: 39000, boost: 1.0, tag: "Gaming Sweet Spot" },
-  { id: "48gb-2x24", name: "48GB (2×24GB) DDR5-7200 CL34", sticks: 2, size: 48, price: 59000, boost: 1.02 },
-  { id: "64gb-4x16", name: "64GB (4×16GB) DDR5-6400 CL32", sticks: 4, size: 64, price: 79000, boost: 1.01 },
-  { id: "96gb-2x48", name: "96GB (2×48GB) DDR5-6400 CL32", sticks: 2, size: 96, price: 99000, boost: 1.01 },
-  { id: "128gb-4x32", name: "128GB (4×32GB) DDR5-5600 CL40", sticks: 4, size: 128, price: 136000, boost: 0.99, tag: "AI / 3D Workstation" },
+  { id: "32gb-2x16", name: "32GB (2×16GB) DDR5-6000 CL30", sticks: 2, size: 32, price: 185000, boost: 1.0, tag: "Gaming Sweet Spot" },
+  { id: "48gb-2x24", name: "48GB (2×24GB) DDR5-7200 CL34", sticks: 2, size: 48, price: 299000, boost: 1.02 },
+  { id: "64gb-4x16", name: "64GB (4×16GB) DDR5-6400 CL32", sticks: 4, size: 64, price: 365000, boost: 1.01 },
+  { id: "96gb-2x48", name: "96GB (2×48GB) DDR5-6400 CL32", sticks: 2, size: 96, price: 499000, boost: 1.01 },
+  { id: "128gb-4x32", name: "128GB (4×32GB) DDR5-5600 CL40", sticks: 4, size: 128, price: 595000, boost: 0.99, tag: "AI / 3D Workstation" },
 ];
 
 /* ───────────────────────── Storage ───────────────────────── */
 export const SSDS = [
-  { id: "1tb-gen4", name: "Aqua 1TB NVMe Gen4", speed: "7,000 MB/s", label: "AQUA 1TB GEN4", price: 28000 },
-  { id: "2tb-gen4", name: "Aqua 2TB NVMe Gen4 Pro", speed: "7,450 MB/s", label: "AQUA 2TB PRO", price: 48000 },
-  { id: "2tb-gen5", name: "Aqua 2TB NVMe Gen5", speed: "12,400 MB/s", label: "AQUA 2TB GEN5", price: 79000 },
-  { id: "4tb-gen5", name: "Aqua 4TB NVMe Gen5 Extreme", speed: "14,500 MB/s", label: "AQUA 4TB GEN5", price: 138000 },
-  { id: "8tb-gen4", name: "Aqua 8TB NVMe Gen4 Vault", speed: "7,000 MB/s", label: "AQUA 8TB VAULT", price: 182000 },
+  { id: "1tb-gen4", name: "Aqua 1TB NVMe Gen4", speed: "7,000 MB/s", label: "AQUA 1TB GEN4", price: 61000 },
+  { id: "2tb-gen4", name: "Aqua 2TB NVMe Gen4 Pro", speed: "7,450 MB/s", label: "AQUA 2TB PRO", price: 115000 },
+  { id: "2tb-gen5", name: "Aqua 2TB NVMe Gen5", speed: "12,400 MB/s", label: "AQUA 2TB GEN5", price: 135500 },
+  { id: "4tb-gen5", name: "Aqua 4TB NVMe Gen5 Extreme", speed: "14,500 MB/s", label: "AQUA 4TB GEN5", price: 245000 },
+  { id: "8tb-gen4", name: "Aqua 8TB NVMe Gen4 Vault", speed: "7,000 MB/s", label: "AQUA 8TB VAULT", price: 365000 },
 ];
 
 /* ───────────────────────── Power Supplies ───────────────────────── */
 export const PSUS = [
-  { id: "750w", name: "Aqua 750W 80+ Gold", watts: 750, rating: "GOLD", price: 33000 },
-  { id: "850w", name: "Aqua 850W 80+ Gold", watts: 850, rating: "GOLD", price: 41000 },
-  { id: "1000w", name: "Aqua 1000W 80+ Platinum", watts: 1000, rating: "PLATINUM", price: 63000 },
-  { id: "1200w", name: "Aqua 1200W 80+ Titanium", watts: 1200, rating: "TITANIUM", price: 89000 },
-  { id: "1600w", name: "Aqua 1600W 80+ Titanium", watts: 1600, rating: "TITANIUM", price: 136000 },
+  { id: "750w", name: "Aqua 750W 80+ Gold", watts: 750, rating: "GOLD", price: 37500 },
+  { id: "850w", name: "Aqua 850W 80+ Gold", watts: 850, rating: "GOLD", price: 46500 },
+  { id: "1000w", name: "Aqua 1000W 80+ Platinum", watts: 1000, rating: "PLATINUM", price: 95000 },
+  { id: "1200w", name: "Aqua 1200W 80+ Titanium", watts: 1200, rating: "TITANIUM", price: 175000 },
+  { id: "1600w", name: "Aqua 1600W 80+ Titanium", watts: 1600, rating: "TITANIUM", price: 287500 },
 ];
 
 /* ───────────────────────── Case finishes ───────────────────────── */
 export const THEMES = [
-  { id: "black", name: "Obsidian Black", swatch: "#0b0e14", price: 46000 },
-  { id: "white", name: "Glacier White", swatch: "#e6ebf0", price: 48000 },
-  { id: "gunmetal", name: "Gunmetal Titanium", swatch: "#4a505a", price: 48000 },
-  { id: "midnight", name: "Midnight Blue", swatch: "#14254a", price: 48000 },
-  { id: "sakura", name: "Sakura Pink", swatch: "#f2c4d2", price: 52000 },
+  { id: "black", name: "Obsidian Black", swatch: "#0b0e14", price: 47500 },
+  { id: "white", name: "Glacier White", swatch: "#e6ebf0", price: 50000 },
+  { id: "gunmetal", name: "Gunmetal Titanium", swatch: "#4a505a", price: 50000 },
+  { id: "midnight", name: "Midnight Blue", swatch: "#14254a", price: 50000 },
+  { id: "sakura", name: "Sakura Pink", swatch: "#f2c4d2", price: 52500 },
 ];
 
 export const GLASS = [

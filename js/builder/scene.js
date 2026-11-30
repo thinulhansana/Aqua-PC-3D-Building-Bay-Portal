@@ -739,7 +739,7 @@ export function createBuilderScene(opts) {
       mats.forEach((m) => {
         if (!m || sharedMats.has(m)) return;
         zoneMats.add(m);
-        ["map", "emissiveMap", "alphaMap"].forEach((k) => m[k] && m[k] !== M.chip?.map && m[k].dispose && k !== "bumpMap" && m[k].userData?.canvas && m[k].dispose());
+        ["map", "emissiveMap", "alphaMap"].forEach((k) => m[k] && m[k] !== M.chip?.map && !(k === "map" && m.blending === THREE.AdditiveBlending) && m[k].dispose && k !== "bumpMap" && m[k].userData?.canvas && m[k].dispose());
         m.dispose();
       });
     });
